@@ -1,0 +1,46 @@
+﻿# Java Math Projects Collection
+
+A collection of 6 Java programs demonstrating various mathematical calculations.
+
+## Programs Included
+
+1. **MeanCalculator** - Calculate mean/average of 8 subjects with grade calculation
+2. **AreaCalculator** - Calculate area of 5 different shapes
+3. **VolumeCalculator** - Calculate volume of 5 different 3D shapes
+4. **StatisticsCalculator** - Statistical calculations (Mean, Median, Mode, Range, Variance, Standard Deviation)
+5. **FinancialCalculator** - Financial calculations (Interest, EMI, Profit/Loss, Discount)
+6. **GeometryCalculator** - Geometry calculations (Pythagorean theorem, Distance, Slope, Perimeter, Quadratic equation)
+
+## How to Run
+
+### Compile all:
+`ash
+javac *.java
+java MeanCalculator
+java AreaCalculator
+java VolumeCalculator
+java StatisticsCalculator
+java FinancialCalculator
+java GeometryCalculator
+
+
+**Create .gitignore**
+`powershell
+@"
+# Compiled Java files
+*.class
+
+# VS Code files
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+*.iml
